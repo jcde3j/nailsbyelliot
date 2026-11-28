@@ -1,7 +1,7 @@
 :root {
   --bg: #f7d1d8;        /* baby pink page */
   --surface: #ffffff;
-  --alt: #fbe6ea;       /* lighter baby pink bands */
+  --alt: #f7d1d8;       /* same baby pink for bands and footer */
   --text: #111111;      /* black lettering */
   --muted: #3d2a30;
   --pink: #ff5c8a;
