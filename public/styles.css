@@ -1,13 +1,13 @@
 :root {
-  --bg: #ffeef3;        /* soft pink page */
+  --bg: #f7d1d8;        /* baby pink page */
   --surface: #ffffff;
-  --alt: #ffd6e2;       /* deeper pink bands */
+  --alt: #fbe6ea;       /* lighter baby pink bands */
   --text: #111111;      /* black lettering */
   --muted: #3d2a30;
   --pink: #ff5c8a;
   --red: #d7263d;
   --red-dark: #a8142a;
-  --line: #f4b3c6;
+  --line: #e9aab6;
   --radius: 16px;
   --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
   --display: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
@@ -23,7 +23,7 @@ h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
 .muted { color: var(--muted); }
 
 .top { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center;
-  padding: 14px 20px; background: rgba(255, 238, 243, .92); backdrop-filter: blur(8px);
+  padding: 14px 20px; background: rgba(247, 209, 216, .92); backdrop-filter: blur(8px);
   border-bottom: 3px solid var(--red); }
 .brand { font-family: var(--display); font-weight: 800; font-size: 1.3rem; text-decoration: none; }
 .brand span { color: var(--red); font-style: italic; font-weight: 600; }
