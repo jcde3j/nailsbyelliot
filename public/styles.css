@@ -17,6 +17,13 @@ html { scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.55; }
 a { color: inherit; }
 i { font-style: normal; color: var(--red); }
+/* every heart on the site is this one rounded shape, drawn in the current text color (red) */
+.h, .divider i, .hearts i, .lh { display: inline-block; width: 1em; height: .92em; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'%3E%3Cpath d='M50 84C50 84 7 56 7 31 7 16 18 7 31 7 40 7 47 12 50 19 53 12 60 7 69 7 82 7 93 16 93 31 93 56 50 84 50 84Z' fill='black' stroke='black' stroke-width='8' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'%3E%3Cpath d='M50 84C50 84 7 56 7 31 7 16 18 7 31 7 40 7 47 12 50 19 53 12 60 7 69 7 82 7 93 16 93 31 93 56 50 84 50 84Z' fill='black' stroke='black' stroke-width='8' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+h2 .h, h3 .h { width: .8em; height: .74em; margin-left: .12em; vertical-align: -.02em; }
+.brand .h { width: .9em; height: .83em; margin-left: .1em; vertical-align: -.05em; }
+footer .h { width: .9em; height: .83em; vertical-align: -.1em; }
+.divider i { width: 1.5rem; height: 1.38rem; font-size: 1rem; }
 h1, h2 { font-family: var(--display); font-weight: 800; letter-spacing: -0.015em; margin: 0 0 .4em; color: var(--text); }
 h1 { font-size: clamp(2rem, 6.4vw, 3.6rem); line-height: 1.1; }
 h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
@@ -38,17 +45,22 @@ nav a { text-decoration: none; font-size: .95rem; font-weight: 600; }
 .divider i { font-size: 1.4rem; }
 
 /* floating hearts behind the hero text */
-.hearts i { position: absolute; color: var(--pink); opacity: .35; font-size: 2.4rem; animation: float 7s ease-in-out infinite; }
+.hearts i { position: absolute; color: var(--red); opacity: .28; font-size: 2.4rem; animation: float 7s ease-in-out infinite; }
 .hearts i:nth-child(1) { left: 6%;  top: 14%; font-size: 2rem;   animation-delay: 0s; }
-.hearts i:nth-child(2) { left: 18%; top: 66%; font-size: 3rem;   animation-delay: 1.2s; color: var(--red); opacity: .22; }
-.hearts i:nth-child(3) { left: 80%; top: 12%; font-size: 3rem;   animation-delay: .6s;  color: var(--red); opacity: .22; }
+.hearts i:nth-child(2) { left: 18%; top: 66%; font-size: 3rem;   animation-delay: 1.2s; opacity: .2; }
+.hearts i:nth-child(3) { left: 80%; top: 12%; font-size: 3rem;   animation-delay: .6s;  opacity: .2; }
 .hearts i:nth-child(4) { left: 90%; top: 58%; font-size: 2rem;   animation-delay: 2s; }
 .hearts i:nth-child(5) { left: 46%; top: 6%;  font-size: 1.6rem; animation-delay: 3s; }
 .hearts i:nth-child(6) { left: 62%; top: 82%; font-size: 2.2rem; animation-delay: 1.8s; }
 @keyframes float { 0%,100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-14px) rotate(6deg); } }
 @media (prefers-reduced-motion: reduce) { .hearts i { animation: none; } }
 .hero > :not(.hearts) { position: relative; }
-.logo { display: block; width: min(100%, 520px); height: auto; margin: 0 auto 18px; }
+.title-art { position: relative; width: min(100%, 520px); margin: 0 auto 78px; }
+.logo { display: block; width: 100%; height: auto; margin: 0; }
+.lh { position: absolute; color: var(--red); height: auto; aspect-ratio: 100 / 92; }
+.lh1 { width: 11%; left: 3%; top: -44%; transform: rotate(-14deg); }
+.lh2 { width: 9%; right: 8%; bottom: -42%; transform: rotate(16deg); }
+.lh3 { width: 6%; right: 1%; bottom: -66%; transform: rotate(24deg); }
 .prices { list-style: none; padding: 0; margin: 20px auto 0; max-width: 560px; }
 .prices li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 2px dotted var(--red); font-size: 1.1rem; }
 .prices li:last-child { border-bottom: 0; }
