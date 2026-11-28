@@ -48,7 +48,7 @@ nav a { text-decoration: none; font-size: .95rem; font-weight: 600; }
 @keyframes float { 0%,100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-14px) rotate(6deg); } }
 @media (prefers-reduced-motion: reduce) { .hearts i { animation: none; } }
 .hero > :not(.hearts) { position: relative; }
-.logo { display: block; width: min(100%, 440px); height: auto; margin: 0 auto 26px; border-radius: var(--radius); border: 3px solid #fff; box-shadow: 0 6px 20px rgba(215, 38, 61, .18); }
+.logo { display: block; width: min(100%, 520px); height: auto; margin: 0 auto 18px; }
 .prices { list-style: none; padding: 0; margin: 20px auto 0; max-width: 560px; }
 .prices li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 2px dotted var(--red); font-size: 1.1rem; }
 .prices li:last-child { border-bottom: 0; }
