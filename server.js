@@ -22,6 +22,7 @@ const MIME = {
   ".avif": "image/avif",
   ".ico": "image/x-icon",
   ".txt": "text/plain; charset=utf-8",
+  ".woff2": "font/woff2",
 };
 
 const TITLES = { "3d": "3D", "blooming-gel": "Blooming Gel", "polka-dot": "Polka Dot" };
