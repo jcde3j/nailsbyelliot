@@ -25,7 +25,7 @@ const MIME = {
 };
 
 const TITLES = { "3d": "3D", "blooming-gel": "Blooming Gel", "polka-dot": "Polka Dot" };
-const ORDER = ["french", "chrome", "3d", "floral", "blooming-gel", "polka-dot", "other"];
+const ORDER = ["french", "chrome", "3d", "floral", "blooming-gel", "polka-dot", "lace", "other"];
 
 function titleCase(slug) {
   if (TITLES[slug]) return TITLES[slug];
